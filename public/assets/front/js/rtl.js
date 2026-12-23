@@ -1,0 +1,19 @@
+$(document).ready(function() {
+    $(".owl-carousel").owlCarousel({
+        autoPlay: 3000,
+        items: 4,
+        itemsDesktop: [1199, 3],
+        itemsDesktopSmall: [979, 3],
+        center: false,
+        nav: true,
+        loop: true,
+        rtl: true, // Enable RTL
+        responsive: {
+            600: {
+                items: 4
+            }
+        }
+    });
+});
+
+
